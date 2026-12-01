@@ -2,6 +2,10 @@
 
 An original offline 3D privateer survival game built for [make.fun's pirate game competition](https://make.fun/bounty/best-pirate-game-20261130-1000).
 
+[![make.fun · best-pirate-game-20261130-1000](https://make.fun/badge/best-pirate-game-20261130-1000.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000?utm_source=github&utm_medium=readme&utm_campaign=best-pirate-game-20261130-1000)
+[![rank](https://make.fun/badge/best-pirate-game-20261130-1000/dingyifeng123456-spec/cinderwake-endless-20261201/rank.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-pirate-game-20261130-1000)
+[![reward](https://make.fun/badge/best-pirate-game-20261130-1000/dingyifeng123456-spec/cinderwake-endless-20261201/reward.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000?utm_source=github&utm_medium=readme&utm_campaign=best-pirate-game-20261130-1000)
+
 Open `game/index.html` in a desktop browser. All scripts, art, sound and the Three.js runtime are local. Alternatively run `node serve.ts --port 8094` and open the printed local address. No installation or network service is required to play.
 
 Hold **W** to accelerate from 0 to 30 knots in three seconds. **S** slows to a stop. **A/D** steers, including while W is held. **Shift+W** reaches 45 knots for a short burst, followed by a 30-second cooldown. Hold the **right mouse button** and drag to orbit; scroll to zoom; **R** restores the following camera.
