@@ -1,0 +1,1 @@
+{"name":"cinderwake-pirate","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node serve.ts --port 8094","dossier":"node main.ts"}}
